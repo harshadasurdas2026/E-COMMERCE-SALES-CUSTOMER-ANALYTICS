@@ -1,0 +1,81 @@
+﻿customer_id,customer_name,city,state,customer_segment,signup_date
+C001,Customer 001,Pune,Madhya Pradesh,Premium,2024-10-15
+C002,Customer 002,Thane,Karnataka,Regular,2024-04-06
+C003,Customer 003,Aurangabad,Maharashtra,New,2025-07-07
+C004,Customer 004,Nagpur,Madhya Pradesh,Regular,2026-04-04
+C005,Customer 005,Nagpur,Goa,Regular,2026-05-27
+C006,Customer 006,Thane,Goa,Regular,2024-07-26
+C007,Customer 007,Pune,Maharashtra,Premium,2024-07-31
+C008,Customer 008,Aurangabad,Gujarat,Regular,2024-02-03
+C009,Customer 009,Mumbai,Goa,Regular,2024-05-07
+C010,Customer 010,Pune,Madhya Pradesh,Regular,2025-05-14
+C011,Customer 011,Kolhapur,Karnataka,Regular,2025-05-07
+C012,Customer 012,Jalgaon,Madhya Pradesh,Premium,2024-11-29
+C013,Customer 013,Aurangabad,Madhya Pradesh,Regular,2024-10-05
+C014,Customer 014,Thane,Gujarat,Regular,2026-01-16
+C015,Customer 015,Aurangabad,Madhya Pradesh,Regular,2025-02-18
+C016,Customer 016,Thane,Gujarat,Premium,2025-12-28
+C017,Customer 017,Kolhapur,Gujarat,Regular,2026-05-16
+C018,Customer 018,Mumbai,Goa,Regular,2024-10-12
+C019,Customer 019,Thane,Goa,Regular,2024-07-01
+C020,Customer 020,Nagpur,Maharashtra,New,2026-05-07
+C021,Customer 021,Kolhapur,Madhya Pradesh,New,2025-07-25
+C022,Customer 022,Nashik,Maharashtra,Premium,2024-09-18
+C023,Customer 023,Mumbai,Madhya Pradesh,Regular,2025-07-13
+C024,Customer 024,Jalgaon,Maharashtra,New,2025-04-08
+C025,Customer 025,Thane,Goa,New,2026-03-25
+C026,Customer 026,Aurangabad,Goa,Premium,2024-08-18
+C027,Customer 027,Nagpur,Goa,Regular,2026-06-11
+C028,Customer 028,Thane,Goa,Regular,2026-04-22
+C029,Customer 029,Kolhapur,Karnataka,Regular,2024-06-11
+C030,Customer 030,Nagpur,Goa,New,2024-05-28
+C031,Customer 031,Nagpur,Gujarat,Regular,2025-04-24
+C032,Customer 032,Mumbai,Goa,Regular,2024-02-10
+C033,Customer 033,Pune,Karnataka,Regular,2024-09-25
+C034,Customer 034,Kolhapur,Karnataka,Premium,2025-01-26
+C035,Customer 035,Jalgaon,Karnataka,Regular,2026-05-22
+C036,Customer 036,Pune,Karnataka,New,2026-06-12
+C037,Customer 037,Thane,Maharashtra,New,2024-05-16
+C038,Customer 038,Thane,Maharashtra,Premium,2026-03-13
+C039,Customer 039,Nashik,Gujarat,Regular,2024-03-22
+C040,Customer 040,Aurangabad,Maharashtra,Premium,2025-11-04
+C041,Customer 041,Mumbai,Karnataka,Premium,2026-01-31
+C042,Customer 042,Thane,Goa,Premium,2026-03-12
+C043,Customer 043,Aurangabad,Goa,Regular,2024-07-20
+C044,Customer 044,Nashik,Karnataka,Regular,2026-03-15
+C045,Customer 045,Pune,Madhya Pradesh,Regular,2024-04-14
+C046,Customer 046,Jalgaon,Karnataka,Regular,2025-04-11
+C047,Customer 047,Nagpur,Maharashtra,Regular,2025-02-26
+C048,Customer 048,Jalgaon,Goa,Regular,2024-10-11
+C049,Customer 049,Aurangabad,Karnataka,Regular,2024-01-20
+C050,Customer 050,Thane,Goa,Premium,2025-11-25
+C051,Customer 051,Thane,Karnataka,Regular,2024-10-29
+C052,Customer 052,Mumbai,Karnataka,New,2025-08-18
+C053,Customer 053,Nashik,Maharashtra,Premium,2025-01-04
+C054,Customer 054,Nagpur,Karnataka,Regular,2024-12-02
+C055,Customer 055,Nagpur,Goa,Premium,2026-03-08
+C056,Customer 056,Pune,Gujarat,Regular,2024-03-26
+C057,Customer 057,Kolhapur,Goa,New,2025-10-24
+C058,Customer 058,Mumbai,Maharashtra,Regular,2025-11-03
+C059,Customer 059,Aurangabad,Gujarat,New,2024-12-07
+C060,Customer 060,Aurangabad,Karnataka,Regular,2024-08-24
+C061,Customer 061,Jalgaon,Madhya Pradesh,Regular,2024-01-05
+C062,Customer 062,Aurangabad,Gujarat,Regular,2026-04-23
+C063,Customer 063,Nashik,Gujarat,New,2026-05-02
+C064,Customer 064,Jalgaon,Karnataka,Premium,2024-08-04
+C065,Customer 065,Nagpur,Madhya Pradesh,Regular,2024-01-29
+C066,Customer 066,Nashik,Madhya Pradesh,Regular,2024-04-20
+C067,Customer 067,Jalgaon,Maharashtra,Regular,2024-03-01
+C068,Customer 068,Nashik,Gujarat,Regular,2026-01-18
+C069,Customer 069,Pune,Madhya Pradesh,Regular,2026-03-13
+C070,Customer 070,Nagpur,Maharashtra,Regular,2024-05-17
+C071,Customer 071,Thane,Madhya Pradesh,New,2025-11-03
+C072,Customer 072,Mumbai,Gujarat,New,2024-06-10
+C073,Customer 073,Nagpur,Madhya Pradesh,Regular,2024-11-26
+C074,Customer 074,Mumbai,Gujarat,Premium,2025-06-23
+C075,Customer 075,Aurangabad,Karnataka,Regular,2025-10-09
+C076,Customer 076,Nagpur,Goa,Premium,2026-02-26
+C077,Customer 077,Nashik,Maharashtra,Regular,2024-02-10
+C078,Customer 078,Mumbai,Karnataka,Premium,2024-06-25
+C079,Customer 079,Kolhapur,Karnataka,Premium,2024-09-09
+C080,Customer 080,Aurangabad,Goa,New,2024-10-06
